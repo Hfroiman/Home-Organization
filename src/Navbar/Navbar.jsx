@@ -3,7 +3,7 @@ import './navbar.css'
 import { NavLink } from 'react-router-dom'
 
 const Navbar = () => {
-  const [user, setUser] = useState("");
+  const [user, setUser] = useState();
 
   useEffect(()=>{
             const obtenerPersonaje = async () => {
@@ -13,8 +13,10 @@ const Navbar = () => {
                 );
 
                 const data = await response.json();
+                
 
-                setUser(data.name);
+                console.log(...data);
+                setUser(...data);
             } catch (error) {
                 console.log(error);
             }
@@ -29,11 +31,11 @@ const Navbar = () => {
       </section>
 
       <section className='navbar-list'>
-        <button className='btn-list' type='button'><NavLink className="navlink" to="/">INICIO</NavLink></button>
+        <button className='btn-list' type='button'><NavLink className="navlink" to="/Home">INICIO</NavLink></button>
         <button className='btn-list' type='button'><NavLink className="navlink" to="/Homework">TAREAS</NavLink></button>
         <button className='btn-list' type='button'><NavLink className="navlink" to="/Members">MIEMBROS</NavLink></button>
-        <button className='btn-list' type='button'><NavLink className="navlink" to="/">HISTORIAL</NavLink></button>
-        <button className='btn-list' type='button'><NavLink className="navlink" to="/">CONFIGURACION</NavLink></button>
+        <button className='btn-list' type='button'><NavLink className="navlink" to="/Home">HISTORIAL</NavLink></button>
+        <button className='btn-list' type='button'><NavLink className="navlink" to="/Home">CONFIGURACION</NavLink></button>
       </section>
 
       <section className='navbar-profile'>

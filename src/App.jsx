@@ -12,11 +12,11 @@ const App = () => {
   <BrowserRouter>
     <Routes>
       {/*login sin navbar */}
-      <Route path="/Login" element={<Login/>} />
+      <Route path="/" element={<Login/>} />
 
       {/*rutas con navbar */}
       <Route element={<Layout/>}>
-        <Route path="/" element={<Home/>} />
+        <Route path="/Home" element={<Home/>} />
         <Route path='/Homework' element={<Homework/>}/>
         <Route path='/Members' element={<Members/>}/>
         <Route path='/Profile' element={<Profile/>}/>

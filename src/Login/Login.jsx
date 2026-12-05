@@ -1,31 +1,43 @@
 import "./login.css";
+import { useNavigate } from "react-router-dom";
 
 const Login = () => {
+  const navigate = useNavigate();
 
-  const [userLogueado, setUserLogueado] = useEstate();
-  const formulario = document.getElementById("formulario");
-
-  formulario.addEventListener("submit", function(event){
-    event.preventDefault();
+  const formulario = (e) => {
+    e.preventDefault();
     const user = document.getElementById("usuario").value;
     const password = document.getElementById("password").value;
-    console.log("Formulario enviado");
+    const UsuarioCorrecto = BuscarUserApi(user, password);
+    if(UsuarioCorrecto)navigate("/Home");
+    console.log("error de ingreso")
+  }
 
-    bool ingreso = consumoApi(user, password);
-  });
-
-  const consumoApi (user, password)=>{
+  async function BuscarUserApi(datos) {
     try {
-      
+      const respuesta = await fetch('localhost:8080/Users/login', {
+        method: "GET",
+        headers: {
+          "Content-type": "application/json",
+        },
+        body: JSON.stringify(datos),
+      })
+      if (!respuesta.ok) {
+        throw new Error("Error en la petición");
+      }
+      const resultado = await respuesta.json();
+      console.log("Respuesta del servidor:", resultado);
+
+      return resultado;
     } catch (error) {
-      console.log(error);
+      console.error("Error al enviar:", error);
     }
   }
 
   return (
-<div className="login-form">
+    <div className="login-form">
       <h2>Iniciar sesión</h2>
-      <form id="Formulario">
+      <form onSubmit={formulario}>
         <div className="form-group">
           <label htmlFor="usuario">Usuario</label>
           <input type="text" id="usuario" name="usuario" required />
