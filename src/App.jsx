@@ -5,6 +5,7 @@ import Layout from './Layout/Layout.jsx'
 import Homework from './Homework/Homework.jsx'
 import Members from './Members/Members.jsx'
 import Profile from './Profile/Profile.jsx'
+import NewHomework from './NewHomework/NewHomework.jsx'
 
 
 const App = () => {
@@ -20,6 +21,7 @@ const App = () => {
         <Route path='/Homework' element={<Homework/>}/>
         <Route path='/Members' element={<Members/>}/>
         <Route path='/Profile' element={<Profile/>}/>
+        <Route path='/NewHomework' element={ <NewHomework/>}/>
       </Route>
     </Routes>
   </BrowserRouter>

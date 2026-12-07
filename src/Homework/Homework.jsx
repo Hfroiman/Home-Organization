@@ -1,11 +1,12 @@
 import './Homework.css'
+import { NavLink } from 'react-router-dom'
 
 const Homework = () => {
   return (
     <div className='homework-body'>
         <section className="Jobs-header">
             <div><h3>Tareas</h3></div>
-            <div><button>+ Nueva tarea</button></div>
+            <button><NavLink className="navlink" to="/NewHomework">Nueva tarea</NavLink></button>
         </section>
 
         <section className="Jobs-btns">
