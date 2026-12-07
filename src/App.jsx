@@ -6,7 +6,7 @@ import Homework from './Homework/Homework.jsx'
 import Members from './Members/Members.jsx'
 import Profile from './Profile/Profile.jsx'
 import NewHomework from './NewHomework/NewHomework.jsx'
-
+import NewUser from "./NewUser/NewUser.jsx";
 
 const App = () => {
   return (
@@ -22,6 +22,7 @@ const App = () => {
         <Route path='/Members' element={<Members/>}/>
         <Route path='/Profile' element={<Profile/>}/>
         <Route path='/NewHomework' element={ <NewHomework/>}/>
+        <Route path='/NewUser' element={ <NewUser/> }/>
       </Route>
     </Routes>
   </BrowserRouter>
