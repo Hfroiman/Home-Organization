@@ -15,29 +15,19 @@ const Profile = () => {
 
                     <label for="exampleFormControlInput" className="form-label mb-2">EDAD</label>
                     <input type="email" className="form-control" id="exampleFormControlInput" placeholder="name@example.com"></input>
+
+                    <label for="exampleFormControlInput" className="form-label mb-2">DNI</label>
+                    <input type="email" className="form-control" id="exampleFormControlInput" placeholder="name@example.com"></input>
+
+                    <label for="exampleFormControlInput" className="form-label mb-2">FOTO</label>
+                    <div className="input-group">
+                        <input type="file" className="form-control" id="inputGroupFile04" aria-describedby="inputGroupFileAddon04" aria-label="Upload"></input>
+                    </div>
                 </form>
             </section>
-
-            <section className='profile-info-adiccional'>
-                <div className="form-field">
-                    <input type="checkbox" id="checkLabel" className="check" />
-                    <label for="checkLabel"> Trabajas</label>
-                </div>
-
-                <div className='range-hs'>
-                    <label for="range2" className="form-label">Rango de horas el cual te encontras fuera del hogar</label>
-                    <div className="form-range">
-                        <input type="range" className="form-range-input" min="0" max="20" value="9" id="rangeBubble"></input>
-                    </div>
-                </div>
-
-                <div className='range-hs'>
-                    <label for="range2" className="form-label">Horas libre en casa</label>
-                    <div className="form-range" data-bs-bubble>
-                        <input type="range" className="form-range-input" min="0" max="20" value="6" id="rangeBubble"></input>
-                    </div>
-                </div>
-                
+            <section className='profile-btns'>
+                <button className='profile-cancelar'>CANCELAR</button>
+                <button className='profile-confirmar'>CONFIRMAR</button>
             </section>
         </div>
     )

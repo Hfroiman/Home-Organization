@@ -16,7 +16,7 @@ const Homework = () => {
             <button>Completadas</button>
           </section>
           <section className='jobs-btns-2'>
-            <button>Todas las personas</button>
+            <button><NavLink className="navlink" to="/Members">Todas las personas</NavLink></button>
           </section>
         </section>
         

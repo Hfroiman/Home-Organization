@@ -1,11 +1,12 @@
 import './HomeTareasRecientes.css'
+import { NavLink } from 'react-router-dom'
 
 const HomeTareasRecientes = () => {
   return (
     <section className='home-tareas-recientes'>
       <section className='home-tareas-recientes-header'>
         <h5>Tareas</h5>
-        <button>+ Nueva tarea</button>
+        <button><NavLink className="navlink" to="/NewHomework">Nueva tarea +</NavLink></button>
       </section>
       <section className='home-tareas-recientes-filtros'>
         <div className='home-tareas-recientes-filtros2'>
