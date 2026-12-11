@@ -7,7 +7,7 @@ const Login = () => {
   return (
     <div className="login-form">
       <h2>Iniciar sesión</h2>
-      <form onSubmit={formulario}>
+      <form>
         <div className="form-group">
           <label htmlFor="usuario">Usuario</label>
           <input type="text" id="usuario" name="usuario" required />
