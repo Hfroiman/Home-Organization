@@ -4,10 +4,14 @@ import { useNavigate } from "react-router-dom";
 const Login = () => {
   const navigate = useNavigate();
   
+  const Formulario =(e)=>{
+    e.preventDefault();
+    navigate("/Home");
+  }
   return (
     <div className="login-form">
       <h2>Iniciar sesión</h2>
-      <form>
+      <form onClick="Formulario">
         <div className="form-group">
           <label htmlFor="usuario">Usuario</label>
           <input type="text" id="usuario" name="usuario" required />
